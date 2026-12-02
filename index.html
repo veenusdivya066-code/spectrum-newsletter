@@ -1,0 +1,298 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SPECTRUM | Art Section</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #111126;
+  color: #f5efff;
+  font-family: Georgia, serif;
+}
+
+/* WELCOME SCREEN */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 35px 15px;
+  background:
+    radial-gradient(ellipse at center, #49406a 0%, #211b3b 48%, #101020 100%);
+}
+
+.cover {
+  width: min(100%, 540px);
+  height: 80vh;
+  min-height: 500px;
+  background: url("./spectrum-cover.png") center / contain no-repeat;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding: 35px 15px;
+}
+
+.enter {
+  display: inline-block;
+  text-decoration: none;
+  color: white;
+  border: 1px solid #d7b9ed;
+  padding: 15px 35px;
+  letter-spacing: 4px;
+  font-size: 13px;
+  background: rgba(30, 20, 55, .8);
+  transition: .3s;
+}
+
+.enter:hover {
+  background: #a18bbd;
+  color: #17142b;
+}
+
+/* NAVIGATION */
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: #17142b;
+  padding: 17px 10px;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 18px;
+  border-bottom: 1px solid #66557d;
+}
+
+nav a {
+  color: #e8d8f5;
+  text-decoration: none;
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+
+/* SECTIONS */
+section {
+  padding: 75px 22px;
+  max-width: 1050px;
+  margin: auto;
+}
+
+.eyebrow {
+  color: #c4a3db;
+  letter-spacing: 4px;
+  font-size: 11px;
+  margin-bottom: 15px;
+}
+
+h2 {
+  font-size: clamp(30px, 6vw, 48px);
+  font-weight: normal;
+  margin-bottom: 18px;
+}
+
+.description {
+  color: #c9c0d6;
+  line-height: 1.9;
+  max-width: 650px;
+  font-size: 15px;
+}
+
+.divider {
+  width: 65px;
+  height: 1px;
+  background: #b99bce;
+  margin: 25px 0;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  margin-top: 35px;
+}
+
+.card {
+  min-height: 170px;
+  padding: 25px 18px;
+  background: linear-gradient(145deg, #302744, #1b1930);
+  border: 1px solid #554364;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+.card h3 {
+  font-size: 20px;
+  font-weight: normal;
+  margin-bottom: 9px;
+}
+
+.card p {
+  font-size: 12px;
+  color: #c9bcd5;
+  line-height: 1.7;
+}
+
+.gallery {
+  background: #19162c;
+  max-width: none;
+  padding-left: max(22px, calc((100% - 1000px)/2));
+  padding-right: max(22px, calc((100% - 1000px)/2));
+}
+
+footer {
+  text-align: center;
+  padding: 55px 20px;
+  background: #0d0d1d;
+  color: #c7b5d6;
+  line-height: 2;
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+@media(max-width: 600px) {
+  .hero { padding: 12px 0; }
+  .cover {
+    min-height: 85vh;
+    width: 100%;
+  }
+  .grid { grid-template-columns: 1fr; }
+  section { padding: 55px 22px; }
+  nav { gap: 12px; }
+  nav a { font-size: 10px; }
+}
+</style>
+</head>
+
+<body>
+
+<!-- WELCOME -->
+<div class="hero" id="home">
+  <div class="cover">
+    <a href="#welcome" class="enter">ENTER SPECTRUM</a>
+  </div>
+</div>
+
+<!-- NAVIGATION -->
+<nav>
+  <a href="#welcome">HOME</a>
+  <a href="#gallery">GALLERY</a>
+  <a href="#writing">WRITINGS</a>
+  <a href="#activities">ACTIVITIES</a>
+  <a href="#achievements">ACHIEVEMENTS</a>
+</nav>
+
+<!-- INTRODUCTION -->
+<section id="welcome">
+  <p class="eyebrow">SRI SUMANGALA GIRLS' SCHOOL</p>
+  <h2>Welcome to Spectrum.</h2>
+  <div class="divider"></div>
+  <p class="description">
+    A celebration of creativity, imagination and expression.
+    Explore the artistic voices, unique perspectives and
+    remarkable creations of our students.
+  </p>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery" id="gallery">
+  <p class="eyebrow">A WORLD OF COLOUR</p>
+  <h2>The Creative Gallery</h2>
+  <p class="description">
+    Every creation tells a story. Discover the artistic
+    expressions and imaginative works of our students.
+  </p>
+  <div class="grid">
+    <div class="card">
+      <h3>Visual Arts</h3>
+      <p>A collection of drawings and artworks.</p>
+    </div>
+    <div class="card">
+      <h3>Creative Expressions</h3>
+      <p>Ideas brought to life through creativity.</p>
+    </div>
+  </div>
+</section>
+
+<!-- WRITING -->
+<section id="writing">
+  <p class="eyebrow">WORDS & IMAGINATION</p>
+  <h2>Between the Lines</h2>
+  <p class="description">
+    A space for stories, poems and creative writing
+    crafted by the talented minds of our students.
+  </p>
+  <div class="grid">
+    <div class="card">
+      <h3>Poetry</h3>
+      <p>Words that capture emotions and imagination.</p>
+    </div>
+    <div class="card">
+      <h3>Creative Writing</h3>
+      <p>Stories and thoughts beyond boundaries.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ACTIVITIES -->
+<section class="gallery" id="activities">
+  <p class="eyebrow">BEYOND THE CLASSROOM</p>
+  <h2>Moments & Milestones</h2>
+  <p class="description">
+    A glimpse into the activities, projects, celebrations
+    and initiatives of our Art Section.
+  </p>
+  <div class="grid">
+    <div class="card">
+      <h3>Special Days</h3>
+      <p>Celebrating creativity and culture.</p>
+    </div>
+    <div class="card">
+      <h3>Projects</h3>
+      <p>Ideas transformed into meaningful work.</p>
+    </div>
+    <div class="card">
+      <h3>Community Initiatives</h3>
+      <p>Creativity with a purpose.</p>
+    </div>
+    <div class="card">
+      <h3>Donations</h3>
+      <p>Sharing kindness through collective efforts.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ACHIEVEMENTS -->
+<section id="achievements">
+  <p class="eyebrow">A RECORD OF EXCELLENCE</p>
+  <h2>Our Achievements</h2>
+  <div class="divider"></div>
+  <p class="description">
+    Celebrating the dedication, progress and accomplishments
+    of our Art Section students.
+  </p>
+  <div class="card" style="margin-top:30px;">
+    <p class="eyebrow">ACADEMIC PERFORMANCE</p>
+    <h2>77.55%</h2>
+    <p>Overall pass rate of Art Section students.</p>
+  </div>
+</section>
+
+<footer>
+  SPECTRUM<br>
+  WHERE CREATIVITY TAKES EVERY SHADE<br><br>
+  ART SECTION | SRI SUMANGALA GIRLS' SCHOOL
+</footer>
+
+</body>
+</html>
